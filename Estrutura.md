@@ -5,7 +5,7 @@ COLOQUEM AQUI AS TAGS DE **HTML** UTILIZADAS
   - LINK - Resolvemos botar o CSS em um arquivo separado do HTML para ficar organizado;
   - BODY -É necessário abrir essa tag para colocarmos o conteúdo do nosso site;
   - HEADER -Achamos melhor colocar uma imagem junto ao título porque chama mais a atenção do usuário em relação ao nosso tema;
-  - H1,H2,H3 - Formas de títulos. A H1 foi usada na header porque é maior, e subtítulos H2 foram usados dentro do article para ajudar na organização do conteúdo;
+  - H1,H2,H3 - Formas de títulos;
   - P- Resolvemos classificar os textos e frases longas como páragrafos abrindo uma tag "p";
   - B - Alguns textos foram colocados em negrito para melhor visualização e destaque na página;
   - NAV - Foi necessário colocarmos o divisor "nav" para colocarmos a lista dos links para as outras páginas de forma organizada e facilmente acessível;
