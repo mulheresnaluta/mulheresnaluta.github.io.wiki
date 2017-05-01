@@ -18,6 +18,7 @@
   - FOOTER -Resolvemos colocar esse divisor no final da página para indicar a outra versão do trabalho em inglês;
   - ACTIVE -Colocamos o seletor "active" para ajudar o usuário na identificação de qual página do portal ele se encontra;
   - IFRAME -Tag necessária para colocar vídeos na página;
+  - CENTER - Usamos essa tag para centralizar um conteúdo dentro do próprio código html.
 
 
 
