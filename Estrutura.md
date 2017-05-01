@@ -1,4 +1,4 @@
-COLOQUEM AQUI AS TAGS DE **HTML** UTILIZADAS 
+ TAGS DE **HTML** UTILIZADAS 
   - HTML - É necessário em todo início e final de código HTML;
   - HEAD -Local para colocar o link do CSS e o título do site que fica na aba do navegador;
   - TITLE - Escolhemos o nome "Mulheres na Luta" porque é o que melhor representa o tema do nosso trabalho: "Desigualdade entre gêneros e violência contra a mulher;
